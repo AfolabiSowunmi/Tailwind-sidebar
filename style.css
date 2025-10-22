@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  letter-spacing: -0.5px;
+  font-family: "Inter", sans-serif;
+}
+.dashboard {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  background-color: rgba(14, 22, 36, 1);
+  color: #e8e8e8;
+}
+.sidebar {
+  min-width: 300px;
+  max-width: 20%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  padding: 1rem;
+  border-right: 0.1px solid gray;
+}
+
+.avatar-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.avatar-icon img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.logo-container {
+  width: 35px;
+  height: 35px;
+}
+.logo-container img {
+  width: 100%;
+  height: 100%;
+}
+.top-sidebar {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+.menu-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 12px 6px;
+  row-gap: 0.35rem;
+}
+.menu-items {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 0.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: snow;
+  width: 100%;
+}
+.icon-container {
+  width: 24px;
+  height: 24px;
+}
+.icon-container i {
+  width: 100%;
+  height: 100%;
+}
+
+.your-teams-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding: 0.3rem 0.25rem;
+}
+.your-team {
+  width: fit-content;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.your-team p {
+  font-weight: 500px;
+  font-size: 0.9rem;
+}
+.your-team-joint {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 0.8rem;
+  padding: 12px 6px;
+}
+.your-team-icon {
+  width: fit-content;
+  height: auto;
+  border: 1px solid white;
+  padding: 0.25rem;
+  border-radius: 0.4rem;
+  column-gap: 0.5rem;
+}
+.bottom-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 1rem;
+  padding: 0.85rem 0.5rem;
+}
+.avatar-container {
+  width: 32px;
+  height: 32px;
+}
+.avatar-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+.right-of-sidebar {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(16, 24, 40, 1);
+}
